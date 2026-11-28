@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="services_meta_title">Меню — NOVIKCAFE</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">NOVIKCAFE</a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" class="active" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <h1 data-i18n="services_page_title">Наше меню</h1>
+            <p data-i18n="services_page_subtitle">Страви європейської та української кухні, сніданки, десерти та напої</p>
+        </div>
+    </section>
+
+    <!-- Menu Categories Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="menu-grid">
+                <div class="menu-category-card">
+                    <div class="menu-cat-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                    </div>
+                    <h3 data-i18n="cat_breakfast_title">Сніданки</h3>
+                    <p data-i18n="cat_breakfast_desc">Поживні та смачні ранкові страви для чудового початку дня.</p>
+                </div>
+                <div class="menu-category-card">
+                    <div class="menu-cat-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 16v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v1"></path><path d="M16 8l5 5-5 5"></path></svg>
+                    </div>
+                    <h3 data-i18n="cat_main_title">Основні страви</h3>
+                    <p data-i18n="cat_main_desc">Різноманітні м'ясні, рибні страви та гарніри європейської та української кухні.</p>
+                </div>
+                <div class="menu-category-card">
+                    <div class="menu-cat-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3 data-i18n="cat_desserts_title">Десерти та випічка</h3>
+                    <p data-i18n="cat_desserts_desc">Свіжі смачні десерти до вашої улюбленої кави чи чаю.</p>
+                </div>
+                <div class="menu-category-card">
+                    <div class="menu-cat-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path></svg>
+                    </div>
+                    <h3 data-i18n="cat_drinks_title">Кавові напої</h3>
+                    <p data-i18n="cat_drinks_desc">Ароматна кава, свіжі чайні та безалкогольні напої.</p>
+                </div>
+            </div>
+
+            <div class="menu-note text-center">
+                <p data-i18n="menu_note">Завітайте до NOVIKCAFE, щоб ознайомитися з повним актуальним меню та насолодитися щедрими порціями наших страв!</p>
+                <a href="contacts.html" class="btn btn-primary" data-i18n="btn_visit">Забронювати столик</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>NOVIKCAFE</h3>
+                <p data-i18n="footer_desc">Затишне місце у Нововолинську для повсякденних зустрічей та святкувань.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p>Пн-Пт: 11:00 - 23:00</p>
+                <p>Сб: 11:00 - 23:00</p>
+                <p>Нд: 16:00 - 23:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>бульвар Шевченка, 24, Нововолинськ</p>
+                <p>Тел: <a href="tel:+380676876558">+380 67 687 6558</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2025 NOVIKCAFE. <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
