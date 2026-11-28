@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="contacts_meta_title">Контакти — NOVIKCAFE</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">NOVIKCAFE</a>
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="index.html" data-i18n="nav_home">Головна</a></li>
+                    <li><a href="about.html" data-i18n="nav_about">Про нас</a></li>
+                    <li><a href="services.html" data-i18n="nav_services">Меню</a></li>
+                    <li><a href="gallery.html" data-i18n="nav_gallery">Галерея</a></li>
+                    <li><a href="contacts.html" class="active" data-i18n="nav_contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="uk">UA</button>
+                    <button class="lang-btn" data-lang="ru">RU</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <h1 data-i18n="contacts_page_title">Контакти</h1>
+            <p data-i18n="contacts_page_subtitle">Зв'яжіться з нами або завітайте до нашого закладу</p>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="section-padding">
+        <div class="container contacts-grid">
+            <div class="contacts-info">
+                <div class="contact-card">
+                    <h3 data-i18n="contact_info_title">Інформація про заклад</h3>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="label_address">Адреса</h4>
+                            <p>бульвар Шевченка, 24, Нововолинськ, Волинська область, Україна, 45400</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="label_phone">Телефон</h4>
+                            <p><a href="tel:+380676876558">+380 67 687 6558</a></p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <div>
+                            <h4 data-i18n="label_hours">Графік роботи</h4>
+                            <p data-i18n="hours_mf">Пн-Пт: 11:00 - 23:00</p>
+                            <p data-i18n="hours_sat">Сб: 11:00 - 23:00</p>
+                            <p data-i18n="hours_sun">Нд: 16:00 - 23:00</p>
+                        </div>
+                    </div>
+
+                    <div class="map-link-wrapper">
+                        <a href="https://www.google.com/maps/place/NOVIKCAFE/@50.7325,24.155,17z" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="btn_map">Відкрити Google Maps</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contacts-map">
+                <div class="map-container-box">
+                    <div class="map-placeholder">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <h3 data-i18n="map_box_title">NOVIKCAFE на карті</h3>
+                        <p data-i18n="map_box_desc">бульвар Шевченка, 24, Нововолинськ</p>
+                        <a href="https://www.google.com/maps/place/NOVIKCAFE/@50.7325,24.155,17z" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="btn_view_map">Переглянути на Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>NOVIKCAFE</h3>
+                <p data-i18n="footer_desc">Затишне місце у Нововолинську для повсякденних зустрічей та святкувань.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_hours_title">Графік роботи</h4>
+                <p>Пн-Пт: 11:00 - 23:00</p>
+                <p>Сб: 11:00 - 23:00</p>
+                <p>Нд: 16:00 - 23:00</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footer_contacts_title">Контакти</h4>
+                <p>бульвар Шевченка, 24, Нововолинськ</p>
+                <p>Тел: <a href="tel:+380676876558">+380 67 687 6558</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2025 NOVIKCAFE. <span data-i18n="rights">Усі права захищені.</span></p>
+        </div>
+    </footer>
+
+    <script src="assets/script.js"></script>
+</body>
+</html>
